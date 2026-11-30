@@ -83,7 +83,6 @@ export const categories = [
   { key: "ai", label: "AI / ML" },
   { key: "full", label: "Full-Stack" },
   { key: "back", label: "Backend" },
-  { key: "front", label: "Frontend" },
 ];
 
 export const projects = [
@@ -97,6 +96,18 @@ export const projects = [
     links: [
       { label: "Live demo", href: "https://lethe-agent-memory.onrender.com" },
       { label: "Code", href: "https://github.com/amn-00/lethe-agent-memory" },
+    ],
+  },
+  {
+    title: "PR Review Agent",
+    badge: "Flagship",
+    cat: "ai",
+    desc: "GitHub App that reviews pull requests. Three parallel LLM lanes flag candidate issues, then a hand-written tool-using agent checks each one against the repo and posts only confirmed findings as inline comments.",
+    stat: "False positives 0.48 → 0.22/PR · 14/16 bugs caught",
+    tags: ["Python", "FastAPI", "Redis", "PostgreSQL", "Groq"],
+    links: [
+      { label: "See a review", href: "https://github.com/amn-00/pr-agent-playground/pull/6" },
+      { label: "Code", href: "https://github.com/amn-00/pr-review-agent" },
     ],
   },
   {
@@ -140,17 +151,6 @@ export const projects = [
     stat: "REST API",
     tags: ["Backend", "Payments flow"],
     links: [{ label: "Code", href: "https://github.com/amn-00/eve-diagnostics-booking-api" }],
-  },
-  {
-    title: "Isles of Kaira",
-    cat: "front",
-    desc: "Interactive fantasy world map drawn in SVG and driven by vanilla JavaScript.",
-    stat: "Zero frameworks",
-    tags: ["JavaScript", "SVG", "Vercel"],
-    links: [
-      { label: "Live demo", href: "https://isles-of-kaira.vercel.app" },
-      { label: "Code", href: "https://github.com/amn-00/isles-of-kaira" },
-    ],
   },
 ];
 
