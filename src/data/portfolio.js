@@ -106,8 +106,8 @@ export const projects = [
     stat: "False positives 0.48 → 0.22/PR · 14/16 bugs caught",
     tags: ["Python", "FastAPI", "Redis", "PostgreSQL", "Groq"],
     links: [
-      { label: "See a review", href: "https://github.com/amn-00/pr-agent-playground/pull/6" },
       { label: "Code", href: "https://github.com/amn-00/pr-review-agent" },
+      { label: "See a review", href: "https://github.com/amn-00/pr-agent-playground/pull/6" },
     ],
   },
   {
