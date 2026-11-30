@@ -37,7 +37,7 @@ export const profile = {
   // Terminal (stats section): each entry is a command and the lines it prints each entry is a command and the lines it prints
   terminal: [
     { cmd: "whoami", out: ["Aman Chaudhary · AI engineer (LLM systems + full-stack)"] },
-    { cmd: "ls ~/projects", out: ["lethe/  devpulse/  sentiment/  real-estate/  isles-of-kaira/"] },
+    { cmd: "ls ~/projects", out: ["lethe/  pr-review-agent/  devpulse/  sentiment/  real-estate/"] },
     { cmd: "cat lethe/README.md", out: ["Long-term memory for LLM agents.", "97% on held-out tests with 88% fewer memories."] },
     { cmd: "pytest -q lethe", out: ["✓ 49 passed"] },
     { cmd: "npm test --prefix devpulse", out: ["✓ 17 integration tests passed"] },
@@ -73,7 +73,7 @@ export const gamePlan = [
     move: "Ship",
     title: "Tested and live",
     text: "CI on every push and real deploys",
-    proof: "66 tests in CI · 5 live demos",
+    proof: "66 tests in CI · 4 live demos",
   },
 ];
 
